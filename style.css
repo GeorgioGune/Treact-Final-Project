@@ -223,6 +223,9 @@ header .row {
     justify-content: space-between;
 }
 
+.header__img--wrapper {
+    width: calc(100% - 480px);
+}
 
 /* 
  
